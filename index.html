@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bulb On/Off</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1 class="title">Bulb Toggle</h1>
+      <p class="subtitle">Click ON to glow, OFF to stop glowing.</p>
+
+      <section id="stage" class="stage" aria-label="Bulb stage">
+        <div class="wire" aria-hidden="true"></div>
+        <div id="bulb" class="bulb" role="img" aria-label="Light bulb" tabindex="0"></div>
+      </section>
+
+      <div class="controls">
+        <button id="btnOn" class="primary" type="button">ON</button>
+        <button id="btnOff" type="button">OFF</button>
+      </div>
+
+      <div id="status" class="status" aria-live="polite"></div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
